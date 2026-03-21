@@ -1,5 +1,6 @@
 # 🔔 Crypto Sentinel
 
+[![CI](https://github.com/sofia-willow/crypto-sentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/sofia-willow/crypto-sentinel/actions)
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 ![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen)

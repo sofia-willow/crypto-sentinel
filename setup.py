@@ -19,6 +19,9 @@ setup(
     install_requires=[
         "aiohttp>=3.9.0",
     ],
+    extras_require={
+        "dev": ["pytest>=8.0"],
+    },
     entry_points={
         "console_scripts": [
             "sentinel=sentinel.cli:main",

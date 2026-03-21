@@ -142,7 +142,7 @@ class TestPriceMonitor(unittest.TestCase):
     """Tests for PriceMonitor with mocked provider."""
 
     def _run(self, coro):
-        return asyncio.get_event_loop().run_until_complete(coro)
+        return asyncio.run(coro)
 
     def test_fetch_once(self) -> None:
         """Monitor fetches and caches prices."""

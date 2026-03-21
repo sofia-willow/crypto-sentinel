@@ -72,10 +72,10 @@ class TestCoinGeckoProvider(unittest.TestCase):
         self.provider = CoinGeckoProvider(rate_limit=0.0)
 
     def tearDown(self) -> None:
-        asyncio.get_event_loop().run_until_complete(self.provider.close())
+        asyncio.run(self.provider.close())
 
     def _run(self, coro):
-        return asyncio.get_event_loop().run_until_complete(coro)
+        return asyncio.run(coro)
 
     def test_get_prices_returns_data(self) -> None:
         """Test that get_prices parses API response correctly."""
